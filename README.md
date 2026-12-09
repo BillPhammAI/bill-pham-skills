@@ -10,6 +10,7 @@ and it works on its own.
 |---|---|
 | [linkedin-post-reader](linkedin-post-reader/) | Read public LinkedIn posts without login or an API key — feed posts, video (MP4 + captions), document captions, Page posts and Pulse articles, via the public page's JSON-LD. Python stdlib only, read-only. |
 | [x-post-reader](x-post-reader/) | Read and browse X/Twitter without login or an API key — posts incl. long-form X Articles, threads, replies, timelines, trending and search, via the free FxEmbed mirror. Python stdlib only, read-only. |
+| [skool-reader](skool-reader/) | Read Skool communities you are a member of — posts, comments, members, search and classroom — via the open-source catknows library and your own session cookie. Read-only. |
 
 ## License
 

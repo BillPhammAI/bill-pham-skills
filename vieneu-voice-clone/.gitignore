@@ -1,0 +1,15 @@
+# Môi trường chạy (nằm ngoài thư mục skill, nhưng chặn lỡ tay)
+.venv/
+hf-cache/
+__pycache__/
+*.pyc
+
+# Giọng đã enroll = chìa khóa clone, TUYỆT ĐỐI không commit
+voices/
+voice.json
+ref.wav
+ref-full.wav
+
+# Audio sinh ra tại chỗ (kể cả 5 giọng mẫu sinh bằng lệnh samples)
+*.wav
+*.mp3
